@@ -1,0 +1,16 @@
+# Ambientes virtuais
+vehicles_env/
+venv/
+.env/
+
+# Configurações locais
+.vs/
+.vscode/
+
+# Arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+
+# Dados locais (opcional)
+data/
